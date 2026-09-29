@@ -1,0 +1,10 @@
+/home/lzu/Failure_disturbance_suppression/rampage/module/main.o
+/home/lzu/Failure_disturbance_suppression/rampage/module/file_operations.o
+/home/lzu/Failure_disturbance_suppression/rampage/module/mmap_phys.o
+/home/lzu/Failure_disturbance_suppression/rampage/module/page_claiming/page_claiming.o
+/home/lzu/Failure_disturbance_suppression/rampage/module/page_claiming/free_page_claiming.o
+/home/lzu/Failure_disturbance_suppression/rampage/module/page_claiming/free_buddy_page_claiming.o
+/home/lzu/Failure_disturbance_suppression/rampage/module/page_claiming/page_cache_claiming.o
+/home/lzu/Failure_disturbance_suppression/rampage/module/page_claiming/anon_page_claiming.o
+/home/lzu/Failure_disturbance_suppression/rampage/module/page_claiming/helper.o
+/home/lzu/Failure_disturbance_suppression/rampage/module/page_claiming/difficult_pages.o

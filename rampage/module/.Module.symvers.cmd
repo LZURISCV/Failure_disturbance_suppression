@@ -1,0 +1,1 @@
+cmd_/home/lzu/Failure_disturbance_suppression/rampage/module/Module.symvers :=  sed 's/ko$$/o/'  /home/lzu/Failure_disturbance_suppression/rampage/module/modules.order | scripts/mod/modpost -m -a     -o /home/lzu/Failure_disturbance_suppression/rampage/module/Module.symvers -n -e -i Module.symvers -T - 

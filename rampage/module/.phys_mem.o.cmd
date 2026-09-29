@@ -1,0 +1,1 @@
+cmd_/home/lzu/Failure_disturbance_suppression/rampage/module/phys_mem.o := ld -melf64lriscv -z noexecstack --no-warn-rwx-segments   -r -o /home/lzu/Failure_disturbance_suppression/rampage/module/phys_mem.o @/home/lzu/Failure_disturbance_suppression/rampage/module/phys_mem.mod 
